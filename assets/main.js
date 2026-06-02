@@ -1,30 +1,23 @@
 console.log("file js caricato");
 
+// DICHIARAZIONE
 const height = prompt("Qual è la tua altezza?");
-
-console.log(height);
-
 const age = prompt("Qual è la tua età?");
+let message;
 
-console.log(age);
+//LOGICA
+if (height >= 140 && age >= 14) {
 
-if (height >= 140) {
-
-    console.log("puoi accedere alle montagne russe");
-}
-
-
-if (age >= 14) {
-
-    console.log("puoi accedere alle montagne russe");
+    message = "puoi accedere alle montagne russe";
 }
 
 else {
 
-    console.log("Non puoi accedere alle montagne russe");
-
+    message = "Non puoi accedere alle montagne russe";
 }
 
+//OUTPUT
+console.log(message);
 
 
 
